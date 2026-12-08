@@ -9,6 +9,15 @@
   </head>
   <body>
     <div id="root"><p style="font-family:sans-serif;padding:24px">Memuat Asisten Guru…</p></div>
+    <script>
+      // Petunjuk bila aplikasi tidak pernah termuat (misalnya hosting menayangkan kode sumber, bukan hasil build).
+      setTimeout(function () {
+        var r = document.getElementById("root");
+        if (r && r.textContent.indexOf("Memuat Asisten Guru") === 0) {
+          r.innerHTML = '<div style="font-family:sans-serif;padding:24px;max-width:640px;line-height:1.6"><h2 style="margin:0 0 8px">Aplikasi belum bisa dimuat</h2><p>Halaman ini kemungkinan menayangkan kode sumber, bukan hasil <em>build</em>. Untuk GitHub Pages: buka <b>Settings → Pages</b>, ubah <b>Source</b> menjadi <b>GitHub Actions</b>, lalu tunggu proses di tab <b>Actions</b> selesai (±2 menit). Untuk hosting lain: jalankan <code>npm run build</code> dan unggah isi folder <code>dist/</code>.</p></div>';
+        }
+      }, 8000);
+    </script>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>

@@ -45,7 +45,7 @@ Hasil `npm run build` adalah situs statis (folder `dist/`) dengan alamat relatif
 
 - **Hostinger / cPanel**: unggah isi folder `dist/` ke `public_html/` (atau subfolder, misalnya `public_html/asisten-guru/`).
 - **Vercel / Netlify**: perintah build `npm run build`, folder keluaran `dist`.
-- **GitHub Pages**: unggah isi `dist/` ke cabang `gh-pages`.
+- **GitHub Pages**: repo ini sudah berisi alur kerja `.github/workflows/deploy.yml`. Cukup sekali buka **Settings → Pages → Build and deployment → Source** dan pilih **GitHub Actions**. Setiap push akan otomatis di-build dan dipasang (pantau di tab **Actions**). Jangan memilih "Deploy from a branch": itu menayangkan kode sumber mentah sehingga halaman berhenti di "Memuat Asisten Guru…".
 
 Tidak perlu server atau basis data.
 
